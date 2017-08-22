@@ -1,5 +1,3 @@
-# Switch to disable MLText behaviour
-
 implements [#2](https://github.com/ecm4u/community-edition/issues/2)
 
 ## Configuration
