@@ -2,7 +2,7 @@
 
 ## Features Added
 
-* [Switch to disable MLText behaviour](ecm4u/community-edition/wiki/Switch-to-disable-MLText-behaviour)
+* [Switch to disable MLText behaviour](Switch-to-disable-MLText-behaviour)
 
 ## Bugs Fixed
 
